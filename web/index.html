@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fafbf9">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="拾光，记录每天偶遇的小美好。">
+  <title>拾光</title>
+  <link rel="icon" href="./assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <script>
+    let appearance;
+    try { appearance = localStorage.getItem('shiguang-appearance'); } catch {}
+    const dark = appearance === 'dark' || (appearance !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+    document.documentElement.dataset.appearance = dark ? 'dark' : 'light';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#141918' : '#fafbf9';
+  </script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-shell" id="app">
+    <div class="page-motion"><main class="scroll-page" id="page"><p class="loading" role="status">正在打开拾光…</p></main></div>
+    <nav id="navigation" class="tab-bar" aria-label="底部导航" hidden></nav>
+  </div>
+  <dialog id="dialog"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input id="album-input" type="file" accept="image/*" multiple hidden>
+  <input id="camera-input" type="file" accept="image/*" capture="environment" hidden>
+  <input id="restore-input" type="file" accept="application/json,.json" hidden>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

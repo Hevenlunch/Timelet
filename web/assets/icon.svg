@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">拾光 · 花朵相机</title>
+  <defs>
+    <linearGradient id="background" x1="76" y1="26" x2="424" y2="498" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCEEC9"/>
+      <stop offset="1" stop-color="#A2CDA5"/>
+    </linearGradient>
+    <linearGradient id="camera" x1="256" y1="150" x2="256" y2="378" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9E9"/>
+      <stop offset="1" stop-color="#F8E2B9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="118" fill="url(#background)"/>
+
+  <!-- Camera body and shutter -->
+  <path d="M139 177h35l15-21a23 23 0 0 1 19-10h62a23 23 0 0 1 19 10l15 21h69a43 43 0 0 1 43 43v112a43 43 0 0 1-43 43H139a43 43 0 0 1-43-43V220a43 43 0 0 1 43-43Z"
+    transform="translate(0 13)" fill="#325B46" opacity=".18"/>
+  <rect x="118" y="158" width="49" height="26" rx="12" fill="#E9AC4F" stroke="#284D3C" stroke-width="10"/>
+  <path d="M139 177h35l15-21a23 23 0 0 1 19-10h62a23 23 0 0 1 19 10l15 21h69a43 43 0 0 1 43 43v112a43 43 0 0 1-43 43H139a43 43 0 0 1-43-43V220a43 43 0 0 1 43-43Z"
+    fill="url(#camera)" stroke="#284D3C" stroke-width="12" stroke-linejoin="round"/>
+  <rect x="343" y="205" width="42" height="23" rx="11.5" fill="#85AC8F" stroke="#284D3C" stroke-width="6"/>
+
+  <!-- A flower in the lens -->
+  <circle cx="256" cy="274" r="78" fill="#A5C8A1" stroke="#284D3C" stroke-width="10"/>
+  <circle cx="256" cy="274" r="61" fill="#31604B"/>
+  <g fill="#FFDD80">
+    <circle cx="256" cy="245" r="19"/>
+    <circle cx="284" cy="265" r="19"/>
+    <circle cx="273" cy="298" r="19"/>
+    <circle cx="239" cy="298" r="19"/>
+    <circle cx="228" cy="265" r="19"/>
+    <circle cx="256" cy="274" r="26"/>
+  </g>
+  <circle cx="256" cy="274" r="14" fill="#DE8C44"/>
+
+  <!-- A glint above the camera -->
+  <path d="M370 99c4 15 10 22 26 26 5 1 5 7 0 8-16 4-22 11-26 26-1 5-7 5-8 0-4-15-11-22-26-26-5-1-5-7 0-8 15-4 22-11 26-26 1-5 7-5 8 0Z"
+    fill="#FFE29A" stroke="#587C51" stroke-width="6" stroke-linejoin="round"/>
+</svg>

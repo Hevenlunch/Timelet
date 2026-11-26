@@ -1,0 +1,10 @@
+/拾光_app_项目需求与开发交接.md
+*.apk
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+node_modules/
